@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "title": "HTML for Beginners",
+    "instructor": "Thappa Technical",
+    "thumbnail": "https://img.youtube.com/vi/5ccq_nLHneE/0.jpg",
+    "description": "Learn HTML from scratch with hands-on projects.",
+    "category": "Web Development",
+    "rating": 4.8,
+    "language":"Hindi/Urdu",
+    "chapters": [
+      { "chap_id": 1, "title": "Introduction to HTML", "videoUrl": "https://www.youtube.com/embed/5ccq_nLHneE?si=VOuboRCHuYbVBCMi", "duration": "05:37:24" }
+
+    ]
+  },
+  {
+    "id": 2,
+    "title": "CSS Full course",
+    "instructor": "Thappa Technical",
+    "thumbnail": "https://img.youtube.com/vi/MSICFljRcb4/hqdefault.jpg",
+    "description": "CSS Full course for beginners.",
+    "category": "Web Development",
+    "rating": 4.7,
+    "language":"Hindi/Urdu",
+    "chapters": [
+      { "chap_id": 1, "title": "CSS Full course Part 1 ", "videoUrl": "https://www.youtube.com/embed/MSICFljRcb4?si=EDS5Pb06Y5hEtLWd", "duration": "11:00:20" },
+      { "chap_id": 2, "title": "CSS Full course Part 2", "videoUrl": "https://www.youtube.com/embed/xAsWteYn1no?si=YLp3dOb9xyRSdEky", "duration": "06:15:37" }
+
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Javascript full tutorial",
+    "instructor": "Love Babbar",
+    "thumbnail": "https://img.youtube.com/vi/rfObCuGLSek/0.jpg",
+    "description": "Beginner-friendly PJavascript programming course. Learn variables, loops, functions, and basic projects.",
+    "category": "Web Development",
+    "rating": 4.6,
+    "language":"Hindi/Urdu",
+    "chapters": [
+      { "chap_id": 1, "title": "Javascript in one course", "videoUrl": "https://www.youtube.com/embed/rfObCuGLSek?si=5YLSUjyN9mo85QhW", "duration": "12:23:39" }
+
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Learn Javascript",
+    "instructor": "Beau Carnes",
+    "thumbnail": "https://img.youtube.com/vi/PkZNo7MFNFg/0.jpg",
+    "description": "Learn how to javascript works in Web deve;pment.",
+    "category": "Web Development",
+    "rating": 4.8,
+    "language":"English",
+    "chapters": [
+      { "chap_id": 1, "title": "Learn Javascript", "videoUrl": "https://www.youtube.com/embed/PkZNo7MFNFg?si=GrMd4sJyqHa71Pxb", "duration": "03:26:43" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "javascript Advance",
+    "instructor": "Thappa Technical",
+    "thumbnail": "https://img.youtube.com/vi/YwsOCN8woA8/0.jpg",
+    "description": "Learn the core and advance concepts of javascript with easiest methodology.",
+    "category": "Web Development",
+    "rating": 4.9,
+    "language":"Hindi/Urdu",
+    "chapters": [
+      { "chap_id": 1, "title": "Advance JavaScript", "videoUrl": "https://www.youtube.com/embed/YwsOCN8woA8?si=QhdE5zD_g--AqggR", "duration": "11:59:22" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Ultimate Pyhton Course",
+    "instructor": "Code with Harry",
+    "thumbnail": "https://img.youtube.com/vi/UrsmFxEIp5k/0.jpg",
+    "description": "Learn how to analyze and manipulate data with Pandas library in Python. Includes hands-on exercises.",
+    "category": "Data Science",
+    "rating": 4.9,
+    "language":"Hindi/Urdu",
+    "chapters": [
+      { "chap_id": 1, "title": "Introduction to Python", "videoUrl": "https://www.youtube.com/embed/UrsmFxEIp5k?si=53HrRDeC5GZj_WRP", "duration": "10:53:55" }
+    ]
+  }
+
+]
